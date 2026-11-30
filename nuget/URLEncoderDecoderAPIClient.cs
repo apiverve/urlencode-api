@@ -68,7 +68,8 @@ namespace APIVerve.API.URLEncoderDecoder
         private static readonly Dictionary<string, ValidationRule> _validationRules = new Dictionary<string, ValidationRule>
         {
             { "text", new ValidationRule { Type = "string", Required = true, MinLength = 1 } },
-            { "action", new ValidationRule { Type = "string", Required = false } }
+            { "action", new ValidationRule { Type = "string", Required = false } },
+            { "mode", new ValidationRule { Type = "string", Required = false } }
         };
 
         /// <summary>Format validation patterns</summary>

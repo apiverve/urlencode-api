@@ -21,5 +21,11 @@ namespace APIVerve.API.URLEncoderDecoder
         /// </summary>
         [JsonProperty("action")]
         public string Action { get; set; }
+
+        /// <summary>
+        /// component (default) percent-encodes spaces as %20 and leaves + alone; form follows application/x-www-form-urlencoded, encoding spaces as + and decoding + as a space
+        /// </summary>
+        [JsonProperty("mode")]
+        public string Mode { get; set; }
     }
 }
