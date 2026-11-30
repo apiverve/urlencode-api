@@ -69,6 +69,12 @@ paths:
                 action:
                   type: string
                   description: The action to perform
+                mode:
+                  type: string
+                  description: >-
+                    component (default) percent-encodes spaces as %20 and leaves
+                    + alone; form follows application/x-www-form-urlencoded,
+                    encoding spaces as + and decoding + as a space
               required:
                 - text
 components:
