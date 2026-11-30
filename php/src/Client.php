@@ -35,7 +35,8 @@ class Client
      */
     private const VALIDATION_RULES = [
         'text' => ['type' => 'string', 'required' => true, 'minLength' => 1],
-        'action' => ['type' => 'string', 'required' => false]
+        'action' => ['type' => 'string', 'required' => false],
+        'mode' => ['type' => 'string', 'required' => false]
     ];
 
     /**
