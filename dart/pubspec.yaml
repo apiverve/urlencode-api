@@ -1,6 +1,6 @@
 name: apiverve_urlencode
 description: "URL Encoder/Decoder converts text into percent-encoded strings or decodes existing URL components back into plain text. Pass any string with an encode or decode action to receive the processed output and your original text."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/urlencode?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/urlencode-api/tree/main/dart
 
